@@ -1,0 +1,75 @@
+# Pop Culture Content Engine — Topic Cluster Config
+# Edit freely. Add topics, remove stale ones, adjust weights.
+# Each category rotates round-robin during batch generation.
+
+categories:
+
+  celebrity_feuds:
+    label: "Celebrity Feuds & Drama"
+    topics:
+      - "Taylor Swift vs Scooter Braun: The Masters War That Changed the Music Industry"
+      - "Nicki Minaj vs Cardi B: What Really Happened at the 2018 NYFW Party"
+      - "Eminem vs Mariah Carey: The Decade-Long Beef That Never Made Sense"
+      - "Kanye West vs Jay-Z: How Two Best Friends Stopped Speaking for Three Years"
+      - "Paris Hilton, Lindsay Lohan, and Nicole Richie: The Three-Way Rivalry That Defined 2006"
+      - "Kim Kardashian vs Taylor Swift: The Phone Call Leak and Its Fallout"
+      - "Tyra Banks vs Naomi Campbell: The Supermodel War the Fashion Industry Tried to Bury"
+      - "Drake vs Pusha T: The 2018 Diss Track War That Exposed a Secret"
+      - "Britney Spears vs Justin Timberlake: Who the Media Blamed After Their Breakup"
+      - "Mariah Carey vs Tommy Mottola: The Marriage That Almost Ended Her Career"
+
+  film_secrets:
+    label: "Film Behind-the-Scenes Secrets"
+    topics:
+      - "Heath Ledger Improvised the Most Iconic Scene in The Dark Knight"
+      - "Eric Stoltz Was Fired from Back to the Future After 6 Weeks of Filming"
+      - "The Jaws Shark Kept Breaking — and It Made the Movie a Masterpiece"
+      - "Will Smith Turned Down The Matrix: What Happened After He Said No"
+      - "Stanley Kubrick Shot 127 Takes of the Here's Johnny Scene in The Shining"
+      - "Macaulay Culkin's Home Alone Salary: The Most Expensive Child Actor Deal in History"
+      - "The Pirates of the Caribbean Scene Johnny Depp Almost Got Fired For"
+      - "James Cameron's Titanic Set Was So Brutal That Crew Members Spiked Their Own Food"
+      - "Mean Girls Was Based on a Real Sociology Book and Lindsay Lohan Almost Didn't Get the Role"
+      - "The Film That Took Bong Joon-ho 10 Years to Make Before It Won Best Picture"
+
+  music_drama:
+    label: "Music Industry Beef & Drama"
+    topics:
+      - "Fleetwood Mac's Rumours: The Entire Band Was Breaking Up While Recording the Album"
+      - "Destiny's Child's Two Fired Members Found Out From a Music Video"
+      - "Milli Vanilli's Grammy Was Revoked — Then One of Them Died"
+      - "Janet Jackson's Super Bowl Wardrobe Malfunction Changed Television Forever"
+      - "Tupac and Biggie Were Actually Friends Before the Media Turned Them Against Each Other"
+      - "Dr. Dre's Exit From Death Row Records: The Night Everything Changed"
+      - "Amy Winehouse's Back to Black: The Relationship That Destroyed and Created Her"
+      - "One Direction's Final Year: What Was Actually Happening Inside the Band"
+      - "The Beatles Breakup: Why Yoko Ono Took the Blame for Something She Didn't Do"
+      - "Dave Chappelle Walking Away From 50 Million Dollars: What He Said Years Later"
+
+  tv_moments:
+    label: "Iconic TV Moments & Industry Secrets"
+    topics:
+      - "Steve Carell's Final Episode of The Office: The Surprise Nobody Saw Coming"
+      - "The Red Wedding: George R.R. Martin's Reason For Killing Everyone You Loved"
+      - "The Sopranos Cut to Black: What David Chase Has Almost Admitted Since 2007"
+      - "Seinfeld's Finale Was So Hated That NBC Received Thousands of Complaint Calls"
+      - "Lost's Creators Admitted They Made It Up as They Went — But That's Not Quite True"
+      - "Breaking Bad's Bryan Cranston Almost Wasn't Cast Because of Malcolm in the Middle"
+      - "The Friends Episode That Changed the Entire Direction of the Show"
+      - "American Idol Season 5: The Most Controversial Result in Reality TV History"
+      - "The Reality TV Manipulation Techniques That Contestants Sign Away Their Right to Fight"
+      - "Chappelle's Show: Dave Chappelle Walked Away at 3 AM and Nobody Knew Why"
+
+  throwback_retrospectives:
+    label: "Throwback & Retrospective Moments"
+    topics:
+      - "Everything That Happened in 2007: The Year Pop Culture Broke"
+      - "Summer 2003: The Last Summer Before Reality TV Changed Everything"
+      - "The Year 2009: The 12 Months That Defined a Decade"
+      - "2012: Gangnam Style, The Avengers, and the Year Nothing Made Sense"
+      - "What Life Was Like in 2005 Before Smartphones Existed"
+      - "The MTV VMAs Moments From 2001 to 2010 Everyone Has Forgotten"
+      - "Movies That Bombed in 2004 That Everyone Now Calls Classics"
+      - "The Celebrity Meltdowns of 2006 That Would Be Handled Very Differently Today"
+      - "The Rise and Fall of Reality TV's Golden Age: 2000 to 2008"
+      - "Summer 2001: The Last Summer Before the World Changed Forever"
